@@ -90,6 +90,11 @@ CURATION = [
     ("https://meli.la/1rXVsAk", "Xiaomi Smart Band 10 Pro", "Wearables", 4.9, 842, "+100 vendidos", "Tienda oficial Xiaomi", True, "Oferta destacada", "Pulsera con pantalla AMOLED, GPS, resistencia 5 ATM y batería de larga duración para actividad diaria y ejercicio."),
     ("https://meli.la/2SXgofx", "Amazon Echo Dot de quinta generación", "Hogar inteligente", 4.9, 228, "+1,000 vendidos", "karsagdl", False, "Oferta destacada", "Bocina inteligente compacta con Alexa, Wi-Fi, Bluetooth y audio multi-room para música y automatizaciones compatibles."),
     ("https://meli.la/2CGwWzm", "Cámara Ezviz C6N Plus 360° con microSD", "Hogar inteligente", 4.9, 106, "+1,000 vendidos", "Tienda oficial Seguridad Total", True, "Oferta destacada", "Cámara interior Full HD motorizada con cobertura de 360°, audio bidireccional, alertas y tarjeta microSD de 32 GB incluida."),
+    ("https://meli.la/1c8SUhn", "Repetidor Wi-Fi TP-Link RE315 AC1200", "Conectividad", 4.7, 464, "+1,000 vendidos", "Tienda oficial TP-Link", True, "Tienda oficial", "Extiende la cobertura Wi-Fi de doble banda y funciona como punto de acceso. Su puerto Ethernet es de 100 Mbps."),
+    ("https://meli.la/1tsA5KU", "Power bank Anker Zolo A1688 de 10,000 mAh y 30 W", "Accesorios", 4.9, 394, "+1,000 vendidos", "Tienda oficial Anker", True, "Tienda oficial", "Batería portátil con cable USB-C integrado y hasta 30 W para recargar teléfonos y tabletas compatibles."),
+    ("https://meli.la/2XyUxxR", "Disco externo Toshiba Canvio Basics de 2 TB", "Almacenamiento", 4.8, 12785, "+10 mil vendidos", "Western Digital", False, "Precio verificado", "Disco portátil USB para respaldar archivos. Viene formateado para Windows y puede requerir reformateo para escribir desde una Mac."),
+    ("https://meli.la/2q6uD1K", "Cargador Ugreen Nexode Mini GaN USB-C de 30 W", "Energía", 4.9, 5119, "+10 mil vendidos", "Home Security", False, "Precio destacado", "Cargador de pared compacto con un puerto USB-C y Power Delivery para teléfonos y tabletas compatibles."),
+    ("https://meli.la/1Pq4w3P", "Micrófono Maono PD200W Hybrid", "Creación de contenido", 4.9, 56, "+100 vendidos", "Tienda oficial Maono", True, "Oferta destacada", "Micrófono dinámico para streaming y podcast con conexión USB, XLR o inalámbrica. Las funciones de procesamiento integradas están disponibles en USB e inalámbrico."),
 ]
 
 
@@ -626,6 +631,27 @@ REVIEW_SNAPSHOTS = {
             "La cobertura de 360 grados, la imagen Full HD y el audio bidireccional son útiles para supervisar interiores.",
             "La configuración requiere la aplicación EZVIZ y este modelo no es resistente al agua ni está pensado para exterior.",
         ],
+    },
+
+    "https://meli.la/1c8SUhn": {
+        "rating": 4.7, "reviews": 464, "checked_at": "2026-12-02T00:00:00-05:00",
+        "snippets": ["Un comprador reportó mejor cobertura en las habitaciones alejadas del router.","Varios compradores mencionaron que pudieron configurarlo rápido desde la aplicación."],
+    },
+    "https://meli.la/1tsA5KU": {
+        "rating": 4.9, "reviews": 394, "checked_at": "2026-12-02T00:00:00-05:00",
+        "snippets": ["Un comprador valoró el tamaño compacto para llevarlo en su mochila de trabajo.","Otro destacó la velocidad de carga y la utilidad del cable USB-C integrado."],
+    },
+    "https://meli.la/2XyUxxR": {
+        "rating": 4.8, "reviews": 12785, "checked_at": "2026-12-02T00:00:00-05:00",
+        "snippets": ["Un comprador destacó que el disco es pequeño y fácil de transportar.","Otro indicó que la consola reconoció el disco después de formatearlo desde la propia consola."],
+    },
+    "https://meli.la/2q6uD1K": {
+        "rating": 4.9, "reviews": 5119, "checked_at": "2026-12-02T00:00:00-05:00",
+        "snippets": ["Un comprador reportó una carga rápida en su iPhone 14 Plus.","Otro recomendó el cargador para usar la carga rápida en un Galaxy S25 Ultra."],
+    },
+    "https://meli.la/1Pq4w3P": {
+        "rating": 4.9, "reviews": 56, "checked_at": "2026-12-02T00:00:00-05:00",
+        "snippets": ["Un comprador obtuvo voz más clara en videollamadas al usar la reducción de ruido del micrófono.","Otro destacó la firmeza de la base y la calidad de los materiales."],
     },
 }
 

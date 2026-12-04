@@ -14,6 +14,9 @@ OUTPUT = ROOT / "data" / "products.json"
 
 
 CURATION = [
+    ("https://meli.la/1gGrfUF", "Adaptador Wi-Fi 6 USB TP-Link Archer TX20U Plus", "Conectividad", 4.8, 1767, "+100 vendidos", "SelectValue", False, "Precio competitivo", "Añade Wi-Fi 6 de doble banda a una PC Windows mediante USB y permite orientar sus dos antenas externas."),
+    ("https://meli.la/2SWRWUV", "Router Mercusys MR70X Wi-Fi 6", "Conectividad", 4.8, 880, "+50 vendidos", "Tienda oficial Mercusys", True, "Tienda oficial", "Router AX1800 de doble banda con puertos Gigabit para actualizar la red de casa y conectar equipos por cable."),
+    ("https://meli.la/1TaQSKh", "Cámara exterior TP-Link Tapo C520WS 2K", "Hogar inteligente", 4.8, 2741, "+10 mil vendidos", "Tienda oficial TP-Link", True, "Tienda oficial", "Vigila patios y entradas con video 2K, cobertura panorámica, detección de movimiento y visión nocturna a color."),
     ("https://meli.la/1UcWwMN", "Audífonos Sony WH-CH520", "Audio", 4.9, 59576, "+50 mil vendidos", "Tienda oficial Sony", True, "Tienda oficial", "Hasta 50 horas de batería, conexión multipunto y una reputación sobresaliente para uso diario."),
     ("https://meli.la/28hDkWy", "Audífonos Soundcore P30i con cancelación de ruido", "Audio", 4.9, 22664, "+1,000 vendidos", "Tienda oficial Soundcore", True, "Precio destacado", "Cancelación de ruido, bajos potentes y hasta 45 horas de reproducción a un precio accesible."),
     ("https://meli.la/1GKjVJE", "Samsung Galaxy Fit3 AMOLED", "Wearables", 4.9, 44745, "+10 mil vendidos", "Tienda oficial Samsung", True, "Precio destacado", "Pantalla AMOLED de 1.6 pulgadas, formato ligero y respaldo de la tienda oficial."),
@@ -100,6 +103,27 @@ CURATION = [
 
 REVIEW_SNAPSHOT_DATE = "2026-09-11T00:00:00-05:00"
 REVIEW_SNAPSHOTS = {
+    "https://meli.la/1gGrfUF": {
+        "rating": 4.8, "reviews": 1767, "checked_at": "2026-12-04T15:34:53.673Z",
+        "snippets": [
+            "En las opiniones del modelo se destaca la instalación rápida y la mejor recepción frente al Wi-Fi integrado de algunos equipos.",
+            "Un comprador obtuvo señal de 5 GHz desde una zona con poca cobertura tras instalar el controlador oficial.",
+        ],
+    },
+    "https://meli.la/2SWRWUV": {
+        "rating": 4.8, "reviews": 880, "checked_at": "2026-12-04T15:34:53.673Z",
+        "snippets": [
+            "Un comprador que venía de un router Wi-Fi 5 destacó la instalación sencilla y la estabilidad de la conexión.",
+            "Un comprador en Mercado Libre reportó buen alcance, aunque observó inestabilidad con muchos equipos y no pudo formar una malla inalámbrica con su Halo H30.",
+        ],
+    },
+    "https://meli.la/1TaQSKh": {
+        "rating": 4.8, "reviews": 2741, "checked_at": "2026-12-04T15:34:53.673Z",
+        "snippets": [
+            "Compradores valoran la calidad de imagen con poca luz y la facilidad de configurar la cámara desde la aplicación.",
+            "Un comprador que probó varios modelos de la marca destacó la nitidez, el audio y la estabilidad de este modelo.",
+        ],
+    },
     "https://meli.la/1UcWwMN": {
         "rating": 4.9, "reviews": 59581,
         "snippets": [

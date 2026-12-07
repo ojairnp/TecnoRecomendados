@@ -14,6 +14,9 @@ OUTPUT = ROOT / "data" / "products.json"
 
 
 CURATION = [
+    ("https://meli.la/1CnPCUM", "Audífonos Soundcore Life Q30 azul con cancelación de ruido", "Audio", 4.8, 13591, "+5 mil vendidos", "Tienda oficial Soundcore", True, "Tienda oficial", "Audífonos de diadema con cancelación activa de ruido y ecualización en la aplicación para viajes y uso diario."),
+    ("https://meli.la/2bmUTWx", "Teclado Logitech K120 USB en español", "Accesorios", 4.8, 20488, "+10 mil vendidos", "Tienda oficial Logitech", True, "Tienda oficial", "Teclado de membrana USB con bloque numérico, útil para escribir o trabajar con hojas de cálculo. La ficha indica distribución Español España."),
+    ("https://meli.la/1JQVmVW", "Impresora multifuncional Epson EcoTank L3560", "Cómputo", 4.8, 1791, "+5 mil vendidos", "Consulta el vendedor en Mercado Libre", False, "Precio observado", "Imprime a color, copia y escanea por Wi-Fi con tanques de tinta recargables. La impresión a doble cara requiere voltear el papel."),
     ("https://meli.la/1gGrfUF", "Adaptador Wi-Fi 6 USB TP-Link Archer TX20U Plus", "Conectividad", 4.8, 1767, "+100 vendidos", "SelectValue", False, "Precio competitivo", "Añade Wi-Fi 6 de doble banda a una PC Windows mediante USB y permite orientar sus dos antenas externas."),
     ("https://meli.la/2SWRWUV", "Router Mercusys MR70X Wi-Fi 6", "Conectividad", 4.8, 880, "+50 vendidos", "Tienda oficial Mercusys", True, "Tienda oficial", "Router AX1800 de doble banda con puertos Gigabit para actualizar la red de casa y conectar equipos por cable."),
     ("https://meli.la/1TaQSKh", "Cámara exterior TP-Link Tapo C520WS 2K", "Hogar inteligente", 4.8, 2741, "+10 mil vendidos", "Tienda oficial TP-Link", True, "Tienda oficial", "Vigila patios y entradas con video 2K, cobertura panorámica, detección de movimiento y visión nocturna a color."),
@@ -103,6 +106,27 @@ CURATION = [
 
 REVIEW_SNAPSHOT_DATE = "2026-09-11T00:00:00-05:00"
 REVIEW_SNAPSHOTS = {
+    "https://meli.la/1CnPCUM": {
+        "rating": 4.8, "reviews": 13591, "checked_at": "2026-12-07T15:34:32.060Z",
+        "snippets": [
+            "Un comprador en México destacó la reducción del ruido del transporte público y la comodidad, aunque el ajuste le quedó algo holgado.",
+            "Otro comprador valoró los graves, el estuche y la conexión a dos dispositivos, y prefirió la calidad de sonido por Bluetooth.",
+        ],
+    },
+    "https://meli.la/2bmUTWx": {
+        "rating": 4.8, "reviews": 20488, "checked_at": "2026-12-07T15:34:32.060Z",
+        "snippets": [
+            "Un comprador que lo usó durante siete meses destacó la suavidad de las teclas y comentó que el teclado seguía funcionando bien.",
+            "Otro comprador valoró las teclas de tamaño normal para escribir sin mirar, frente a los teclados compactos que había usado.",
+        ],
+    },
+    "https://meli.la/1JQVmVW": {
+        "rating": 4.8, "reviews": 1791, "checked_at": "2026-12-07T15:34:32.060Z",
+        "snippets": [
+            "Un comprador quedó conforme con el rendimiento de la tinta y reportó que pudo imprimir en oficio, aunque señaló que la copia en ese tamaño no está disponible.",
+            "Un comprador consideró lentas algunas tareas y señaló que debe volver a insertar la hoja al imprimir por ambas caras.",
+        ],
+    },
     "https://meli.la/1gGrfUF": {
         "rating": 4.8, "reviews": 1767, "checked_at": "2026-12-04T15:34:53.673Z",
         "snippets": [

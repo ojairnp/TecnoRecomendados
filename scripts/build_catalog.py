@@ -14,6 +14,10 @@ OUTPUT = ROOT / "data" / "products.json"
 
 
 CURATION = [
+    ("https://meli.la/1ARrKd2", "Super Mario Bros. Wonder para Nintendo Switch en cartucho", "Gaming", 4.9, 20361, "+50 mil vendidos", "Slang", True, "Precio observado", "Juego de plataformas en edición estándar física, con modo cooperativo local."),
+    ("https://meli.la/2gFwJvi", "Marvel’s Spider-Man 2 para PS5, edición estándar en disco", "Gaming", 4.9, 6591, "+10 mil vendidos", "A2Z", True, "Precio observado", "Aventura para un jugador con Peter Parker y Miles Morales. El disco requiere una PS5 con lector."),
+    ("https://meli.la/1qB6Wws", "Adaptador Ethernet Gigabit TP-Link UE306 USB-A", "Conectividad", 4.9, 83, "+500 vendidos", "Tienda oficial TP-Link", True, "Tienda oficial", "Añade un puerto Ethernet a una laptop o a una Nintendo Switch compatible mediante USB-A."),
+    ("https://meli.la/2QMQ7ZS", "Webcam Logitech C270 HD 720p", "Videollamadas", 4.8, 15875, "+10 mil vendidos", "Nuvitu Electronics", True, "Precio observado", "Cámara USB con micrófono integrado para videollamadas y clases a 720p."),
     ("https://meli.la/1CnPCUM", "Audífonos Soundcore Life Q30 azul con cancelación de ruido", "Audio", 4.8, 13591, "+5 mil vendidos", "Tienda oficial Soundcore", True, "Tienda oficial", "Audífonos de diadema con cancelación activa de ruido y ecualización en la aplicación para viajes y uso diario."),
     ("https://meli.la/2bmUTWx", "Teclado Logitech K120 USB en español", "Accesorios", 4.8, 20488, "+10 mil vendidos", "Tienda oficial Logitech", True, "Tienda oficial", "Teclado de membrana USB con bloque numérico, útil para escribir o trabajar con hojas de cálculo. La ficha indica distribución Español España."),
     ("https://meli.la/1JQVmVW", "Impresora multifuncional Epson EcoTank L3560", "Cómputo", 4.8, 1791, "+5 mil vendidos", "Consulta el vendedor en Mercado Libre", False, "Precio observado", "Imprime a color, copia y escanea por Wi-Fi con tanques de tinta recargables. La impresión a doble cara requiere voltear el papel."),
@@ -106,6 +110,34 @@ CURATION = [
 
 REVIEW_SNAPSHOT_DATE = "2026-09-11T00:00:00-05:00"
 REVIEW_SNAPSHOTS = {
+    "https://meli.la/1ARrKd2": {
+        "rating": 4.9, "reviews": 20361, "checked_at": "2026-12-08T17:17:50.739Z",
+        "snippets": [
+            "Compradores destacan lo divertido que resulta jugar en compañía y sus gráficos.",
+            "Un comprador esperaba la edición latinoamericana y recibió una edición japonesa con español. Conviene confirmar la región del cartucho.",
+        ],
+    },
+    "https://meli.la/2gFwJvi": {
+        "rating": 4.9, "reviews": 6591, "checked_at": "2026-12-08T17:17:50.739Z",
+        "snippets": [
+            "Las opiniones del producto resaltan los gráficos y la jugabilidad.",
+            "Los compradores también valoran la historia y los combates.",
+        ],
+    },
+    "https://meli.la/1qB6Wws": {
+        "rating": 4.9, "reviews": 83, "checked_at": "2026-12-08T17:17:50.739Z",
+        "snippets": [
+            "Compradores lo encuentran práctico para laptops sin puerto de red y mencionan una conexión estable.",
+            "Un comprador comentó que pudo conectarlo sin instalar controladores. TP-Link indica que Windows 7 y 8 sí los requieren.",
+        ],
+    },
+    "https://meli.la/2QMQ7ZS": {
+        "rating": 4.8, "reviews": 15875, "checked_at": "2026-12-08T17:17:50.739Z",
+        "snippets": [
+            "En las reseñas se destaca la instalación sencilla y la relación calidad-precio.",
+            "Compradores valoran que el micrófono integrado permita hacer llamadas sin usar otro equipo.",
+        ],
+    },
     "https://meli.la/1CnPCUM": {
         "rating": 4.8, "reviews": 13591, "checked_at": "2026-12-07T15:34:32.060Z",
         "snippets": [

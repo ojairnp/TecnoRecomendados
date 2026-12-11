@@ -14,6 +14,12 @@ OUTPUT = ROOT / "data" / "products.json"
 
 
 CURATION = [
+    ("https://meli.la/1vCxmfE", "Super Mario Party Jamboree para Nintendo Switch en cartucho", "Gaming", 4.9, 7361, "+10 mil vendidos", "Mercado Libre", True, "Precio observado", "Edición estándar física para Nintendo Switch, con partidas locales para hasta cuatro participantes en modos compatibles."),
+    ("https://meli.la/11Y1Hdj", "Splatoon Raiders para Nintendo Switch 2, edición física", "Gaming", 5, 447, "+1,000 vendidos", "Tienda oficial Nintendo", True, "Oferta destacada", "Edición estándar física de la aventura de acción y exploración de Splatoon, exclusiva de Nintendo Switch 2."),
+    ("https://meli.la/2iepTJ6", "The Legend of Zelda: Link’s Awakening para Switch en cartucho", "Gaming", 4.9, 2171, "+10 mil vendidos", "Game Center Inc", True, "Oferta destacada", "Edición estándar física para Nintendo Switch. Aventura individual con exploración y acertijos en la isla Koholint."),
+    ("https://meli.la/1TMq7ac", "PlayStation 5 Slim Digital de 825 GB con ASTRO BOT y Gran Turismo 7", "Gaming", 4.9, 16764, "+10 mil vendidos", "Tienda oficial PlayStation", True, "Tienda oficial", "Consola blanca CFI-2115B01X de 825 GB con un DualSense y dos juegos descargables. El paquete es la edición digital sin lector incluido."),
+    ("https://meli.la/2KyKWoe", "TP-Link Deco M4 AC1200 Mesh, paquete de 2", "Conectividad", 4.9, 3557, "+5 mil vendidos", "Mercado Libre", True, "Oferta destacada", "Dos nodos Wi-Fi de doble banda para ampliar la cobertura entre habitaciones o pisos bajo una sola red."),
+    ("https://meli.la/1K4zYhg", "Audífonos Soundcore AeroClip azules, de oído abierto", "Audio", 4.8, 456, "+100 vendidos", "Tienda oficial Soundcore", True, "Precio con cupón", "Audífonos de clip A3388 con diseño abierto para oír el entorno. El precio mostrado aplica con cupón."),
     ("https://meli.la/1ARrKd2", "Super Mario Bros. Wonder para Nintendo Switch en cartucho", "Gaming", 4.9, 20361, "+50 mil vendidos", "Slang", True, "Precio observado", "Juego de plataformas en edición estándar física, con modo cooperativo local."),
     ("https://meli.la/2gFwJvi", "Marvel’s Spider-Man 2 para PS5, edición estándar en disco", "Gaming", 4.9, 6591, "+10 mil vendidos", "A2Z", True, "Precio observado", "Aventura para un jugador con Peter Parker y Miles Morales. El disco requiere una PS5 con lector."),
     ("https://meli.la/1qB6Wws", "Adaptador Ethernet Gigabit TP-Link UE306 USB-A", "Conectividad", 4.9, 83, "+500 vendidos", "Tienda oficial TP-Link", True, "Tienda oficial", "Añade un puerto Ethernet a una laptop o a una Nintendo Switch compatible mediante USB-A."),
@@ -110,6 +116,48 @@ CURATION = [
 
 REVIEW_SNAPSHOT_DATE = "2026-09-11T00:00:00-05:00"
 REVIEW_SNAPSHOTS = {
+    "https://meli.la/1vCxmfE": {
+        "rating": 4.9, "reviews": 7361, "checked_at": "2026-12-11T13:27:37Z",
+        "snippets": [
+            "Un comprador confirmó que recibió el juego original con idioma español.",
+            "Una reseña destaca lo entretenido que resulta jugar en familia.",
+        ],
+    },
+    "https://meli.la/11Y1Hdj": {
+        "rating": 5, "reviews": 447, "checked_at": "2026-12-11T13:27:37Z",
+        "snippets": [
+            "Un comprador destacó la fluidez y la imagen al jugar en el televisor.",
+            "Una reseña reportó que el juego llegó bien protegido.",
+        ],
+    },
+    "https://meli.la/2iepTJ6": {
+        "rating": 4.9, "reviews": 2171, "checked_at": "2026-12-11T13:27:37Z",
+        "snippets": [
+            "Un comprador valoró el aspecto visual y la experiencia de exploración en 2D.",
+            "Un comprador recibió la edición europea. La oferta indica envío desde Estados Unidos.",
+        ],
+    },
+    "https://meli.la/1TMq7ac": {
+        "rating": 4.9, "reviews": 16764, "checked_at": "2026-12-11T13:27:37Z",
+        "snippets": [
+            "Las opiniones destacan la carga rápida y la nitidez de los gráficos.",
+            "Un comprador indicó que recibió el paquete completo en buen estado.",
+        ],
+    },
+    "https://meli.la/2KyKWoe": {
+        "rating": 4.9, "reviews": 3557, "checked_at": "2026-12-11T13:27:37Z",
+        "snippets": [
+            "Compradores reportan mejor cobertura y estabilidad al instalar los dos nodos en pisos distintos.",
+            "Un comprador necesitó un segundo intento para completar la configuración en la aplicación Deco.",
+        ],
+    },
+    "https://meli.la/1K4zYhg": {
+        "rating": 4.8, "reviews": 456, "checked_at": "2026-12-11T13:27:37Z",
+        "snippets": [
+            "Compradores destacan la comodidad y que pueden seguir oyendo lo que ocurre alrededor.",
+            "Un comprador reportó incomodidad tras ajustarlos hacia abajo para conseguir más volumen.",
+        ],
+    },
     "https://meli.la/1ARrKd2": {
         "rating": 4.9, "reviews": 20361, "checked_at": "2026-12-08T17:17:50.739Z",
         "snippets": [

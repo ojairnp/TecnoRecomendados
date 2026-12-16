@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T05:05:43.885Z",
+  "generated_at": "2026-12-16T20:21:33.280Z",
   "source_note": "Precios y disponibilidad se verifican diariamente. Calificaciones, ventas y extractos de opiniones son una referencia editorial observada en Mercado Libre México y pueden cambiar.",
   "products": [
     {
@@ -9,8 +9,8 @@
       "permalink": "https://www.mercadolibre.com.mx/super-mario-party-jamboree-super-mario-standard-nintendo-switch-fisico/p/MLM41138489",
       "title": "Super Mario Party Jamboree para Nintendo Switch en cartucho",
       "category": "Gaming",
-      "price": 953.56,
-      "previous_price": 1274,
+      "price": 959.32,
+      "previous_price": 1281,
       "currency": "MXN",
       "discount": 25,
       "rating": 4.9,
@@ -27,7 +27,7 @@
         "Un comprador confirmó que recibió el juego original con idioma español.",
         "Una reseña destaca lo entretenido que resulta jugar en familia."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-12-11T13:27:37Z"
     },
     {
@@ -54,7 +54,7 @@
         "Un comprador destacó la fluidez y la imagen al jugar en el televisor.",
         "Una reseña reportó que el juego llegó bien protegido."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-12-11T13:27:37Z"
     },
     {
@@ -63,8 +63,8 @@
       "permalink": "https://www.mercadolibre.com.mx/the-legend-of-zelda-links-awakening/p/MLM15249449",
       "title": "The Legend of Zelda: Link’s Awakening para Switch en cartucho",
       "category": "Gaming",
-      "price": 963.5,
-      "previous_price": 1321,
+      "price": 969.32,
+      "previous_price": 1329,
       "currency": "MXN",
       "discount": 27,
       "rating": 4.9,
@@ -81,19 +81,19 @@
         "Un comprador valoró el aspecto visual y la experiencia de exploración en 2D.",
         "Un comprador recibió la edición europea. La oferta indica envío desde Estados Unidos."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-12-11T13:27:37Z"
     },
     {
-      "id": "MLM6666375864",
+      "id": "MLM4587196584",
       "catalog_product_id": "MLM61403702",
       "permalink": "https://www.mercadolibre.com.mx/consola-playstation-5-slim-digital-825-gb/p/MLM61403702",
       "title": "PlayStation 5 Slim Digital de 825 GB con ASTRO BOT y Gran Turismo 7",
       "category": "Gaming",
-      "price": 13609,
-      "previous_price": null,
+      "price": 13599,
+      "previous_price": 15899,
       "currency": "MXN",
-      "discount": null,
+      "discount": 14,
       "rating": 4.9,
       "reviews": 16764,
       "sold": "+10 mil vendidos",
@@ -108,7 +108,7 @@
         "Las opiniones destacan la carga rápida y la nitidez de los gráficos.",
         "Un comprador indicó que recibió el paquete completo en buen estado."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-12-11T13:27:37Z"
     },
     {
@@ -135,7 +135,7 @@
         "Compradores reportan mejor cobertura y estabilidad al instalar los dos nodos en pisos distintos.",
         "Un comprador necesitó un segundo intento para completar la configuración en la aplicación Deco."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-12-11T13:27:37Z"
     },
     {
@@ -155,26 +155,26 @@
       "official_store": true,
       "price_signal": "Precio con cupón",
       "reason": "Audífonos de clip A3388 con diseño abierto para oír el entorno. El precio mostrado aplica con cupón.",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_2X_649853-MLA116857057227_082026-F.webp",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_2X_829167-MLA122095729638_122026-F.webp",
       "affiliate_url": "https://meli.la/1K4zYhg",
       "available": true,
       "review_snippets": [
         "Compradores destacan la comodidad y que pueden seguir oyendo lo que ocurre alrededor.",
         "Un comprador reportó incomodidad tras ajustarlos hacia abajo para conseguir más volumen."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-12-11T13:27:37Z"
     },
     {
-      "id": "MLM1969909019",
+      "id": "MLM2617267716",
       "catalog_product_id": "MLM27826560",
       "permalink": "https://www.mercadolibre.com.mx/videojuego-super-mario-bros-wonder-juego-fisico-para-nintendo-switch-y-switch-2/p/MLM27826560",
       "title": "Super Mario Bros. Wonder para Nintendo Switch en cartucho",
       "category": "Gaming",
-      "price": 796.24,
-      "previous_price": 1399,
+      "price": 789,
+      "previous_price": 1192,
       "currency": "MXN",
-      "discount": 43,
+      "discount": 33,
       "rating": 4.9,
       "reviews": 20361,
       "sold": "+50 mil vendidos",
@@ -189,19 +189,19 @@
         "Compradores destacan lo divertido que resulta jugar en compañía y sus gráficos.",
         "Un comprador esperaba la edición latinoamericana y recibió una edición japonesa con español. Conviene confirmar la región del cartucho."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-12-08T17:17:50.739Z"
     },
     {
-      "id": "MLM3574977995",
+      "id": "MLM3733530744",
       "catalog_product_id": "MLM26835194",
       "permalink": "https://www.mercadolibre.com.mx/marvel-spider-man-2-ps5-edicion-estandar/p/MLM26835194",
       "title": "Marvel’s Spider-Man 2 para PS5, edición estándar en disco",
       "category": "Gaming",
-      "price": 923.96,
-      "previous_price": null,
+      "price": 869.99,
+      "previous_price": 1199,
       "currency": "MXN",
-      "discount": null,
+      "discount": 27,
       "rating": 4.9,
       "reviews": 6591,
       "sold": "+10 mil vendidos",
@@ -216,7 +216,7 @@
         "Las opiniones del producto resaltan los gráficos y la jugabilidad.",
         "Los compradores también valoran la historia y los combates."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-12-08T17:17:50.739Z"
     },
     {
@@ -243,7 +243,7 @@
         "Compradores lo encuentran práctico para laptops sin puerto de red y mencionan una conexión estable.",
         "Un comprador comentó que pudo conectarlo sin instalar controladores. TP-Link indica que Windows 7 y 8 sí los requieren."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-12-08T17:17:50.739Z"
     },
     {
@@ -252,10 +252,10 @@
       "permalink": "https://www.mercadolibre.com.mx/webcam-c270-logitech-color-negro-hd/p/MLM18931576",
       "title": "Webcam Logitech C270 HD 720p",
       "category": "Videollamadas",
-      "price": 402,
+      "price": 390,
       "previous_price": 999,
       "currency": "MXN",
-      "discount": 59,
+      "discount": 60,
       "rating": 4.8,
       "reviews": 15875,
       "sold": "+10 mil vendidos",
@@ -270,7 +270,7 @@
         "En las reseñas se destaca la instalación sencilla y la relación calidad-precio.",
         "Compradores valoran que el micrófono integrado permita hacer llamadas sin usar otro equipo."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-12-08T17:17:50.739Z"
     },
     {
@@ -290,14 +290,14 @@
       "official_store": true,
       "price_signal": "Tienda oficial",
       "reason": "Audífonos de diadema con cancelación activa de ruido y ecualización en la aplicación para viajes y uso diario.",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_2X_797346-MLA114567036674_082026-F.webp",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_2X_801958-MLA123941707495_122026-F.webp",
       "affiliate_url": "https://meli.la/1CnPCUM",
       "available": true,
       "review_snippets": [
         "Un comprador en México destacó la reducción del ruido del transporte público y la comodidad, aunque el ajuste le quedó algo holgado.",
         "Otro comprador valoró los graves, el estuche y la conexión a dos dispositivos, y prefirió la calidad de sonido por Bluetooth."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-12-07T15:34:32.060Z"
     },
     {
@@ -324,7 +324,7 @@
         "Un comprador que lo usó durante siete meses destacó la suavidad de las teclas y comentó que el teclado seguía funcionando bien.",
         "Otro comprador valoró las teclas de tamaño normal para escribir sin mirar, frente a los teclados compactos que había usado."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-12-07T15:34:32.060Z"
     },
     {
@@ -351,7 +351,7 @@
         "Un comprador quedó conforme con el rendimiento de la tinta y reportó que pudo imprimir en oficio, aunque señaló que la copia en ese tamaño no está disponible.",
         "Un comprador consideró lentas algunas tareas y señaló que debe volver a insertar la hoja al imprimir por ambas caras."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-12-07T15:34:32.060Z"
     },
     {
@@ -360,7 +360,7 @@
       "permalink": "https://www.mercadolibre.com.mx/adaptador-usb-archer-tx20u-plus-tp-link-doble-banda-wifi-6/p/MLM22803359",
       "title": "Adaptador Wi-Fi 6 USB TP-Link Archer TX20U Plus",
       "category": "Conectividad",
-      "price": 863.9,
+      "price": 866.93,
       "previous_price": null,
       "currency": "MXN",
       "discount": null,
@@ -378,7 +378,7 @@
         "En las opiniones del modelo se destaca la instalación rápida y la mejor recepción frente al Wi-Fi integrado de algunos equipos.",
         "Un comprador obtuvo señal de 5 GHz desde una zona con poca cobertura tras instalar el controlador oficial."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-12-04T15:34:53.673Z"
     },
     {
@@ -405,7 +405,7 @@
         "Un comprador que venía de un router Wi-Fi 5 destacó la instalación sencilla y la estabilidad de la conexión.",
         "Un comprador en Mercado Libre reportó buen alcance, aunque observó inestabilidad con muchos equipos y no pudo formar una malla inalámbrica con su Halo H30."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-12-04T15:34:53.673Z"
     },
     {
@@ -432,19 +432,19 @@
         "Compradores valoran la calidad de imagen con poca luz y la facilidad de configurar la cámara desde la aplicación.",
         "Un comprador que probó varios modelos de la marca destacó la nitidez, el audio y la estabilidad de este modelo."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-12-04T15:34:53.673Z"
     },
     {
-      "id": "MLM3702572724",
+      "id": "MLM6367912860",
       "catalog_product_id": "MLM23138487",
       "permalink": "https://www.mercadolibre.com.mx/audifonos-inalambricos-sony-wh-ch520-negro/p/MLM23138487",
       "title": "Audífonos Sony WH-CH520",
       "category": "Audio",
-      "price": 609,
-      "previous_price": 1319,
+      "price": 999,
+      "previous_price": null,
       "currency": "MXN",
-      "discount": 53,
+      "discount": null,
       "rating": 4.9,
       "reviews": 59581,
       "sold": "+50 mil vendidos",
@@ -459,7 +459,7 @@
         "Amé el producto, lo recomiendo totalmente.",
         "Están preciosos, no lastiman porque uso lentes y tienen buen sonido."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
@@ -479,14 +479,14 @@
       "official_store": true,
       "price_signal": "Precio destacado",
       "reason": "Cancelación de ruido, bajos potentes y hasta 45 horas de reproducción a un precio accesible.",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_2X_822646-MLA99501667670_112025-F.webp",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_2X_652487-MLA123947513537_122026-F.webp",
       "affiliate_url": "https://meli.la/28hDkWy",
       "available": true,
       "review_snippets": [
         "Me sorprendieron bastante; el sonido y los materiales son buenos.",
         "Valió cada centavo."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
@@ -513,21 +513,19 @@
         "La pantalla es de calidad y con una imagen perfecta.",
         "La batería dura ocho días."
       ],
-      "last_price_check": "2026-12-15T08:46:50.586Z",
-      "last_review_check": "2026-09-11T00:00:00-05:00",
-      "last_price_error": "2026-12-16T05:05:43.885Z",
-      "last_price_error_message": "No se encontró la ficha destacada del producto"
+      "last_price_check": "2026-12-16T20:21:33.280Z",
+      "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
-      "id": "MLM3393649983",
+      "id": "MLM6535742784",
       "catalog_product_id": "MLM24519483",
       "permalink": "https://www.mercadolibre.com.mx/auriculares-inalambrico-over-ear-jbl-tune-720bt-bluetooth/p/MLM24519483",
       "title": "Audífonos JBL Tune 720BT",
       "category": "Audio",
-      "price": 872.03,
-      "previous_price": 1499,
+      "price": 899,
+      "previous_price": 1074,
       "currency": "MXN",
-      "discount": 41,
+      "discount": 16,
       "rating": 4.9,
       "reviews": 29034,
       "sold": "+10 mil vendidos",
@@ -542,7 +540,7 @@
         "La calidad de sonido ya era buenísima.",
         "Decidí volver a confiar en la marca."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
@@ -569,7 +567,7 @@
         "Su instalación es fácil y es rápida de conectar.",
         "La calidad de imagen es excelente."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
@@ -596,7 +594,7 @@
         "Mejoró bastante comparado con la versión anterior.",
         "Solo necesito un control remoto en lugar de dos."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
@@ -623,19 +621,19 @@
         "Es compatible con la app Xbox para jugar vía nube.",
         "Este control es más cómodo y práctico."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
-      "id": "MLM1470081020",
+      "id": "MLM6777808332",
       "catalog_product_id": "MLM16211423",
       "permalink": "https://www.mercadolibre.com.mx/mouse-gaming-logitech-g203/p/MLM16211423",
       "title": "Mouse gaming Logitech G203",
       "category": "Gaming",
-      "price": 331.37,
-      "previous_price": 799,
+      "price": 299,
+      "previous_price": 598,
       "currency": "MXN",
-      "discount": 58,
+      "discount": 50,
       "rating": 4.9,
       "reviews": 56185,
       "sold": "+10 mil vendidos",
@@ -650,7 +648,7 @@
         "El producto es original y la app sí lo reconoce.",
         "Ahora me matan igual, pero con estilo."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
@@ -659,10 +657,10 @@
       "permalink": "https://www.mercadolibre.com.mx/mouse-inalambrico-logitech-m170-negro-color-azul/p/MLM75668135",
       "title": "Mouse inalámbrico Logitech M170",
       "category": "Accesorios",
-      "price": 198.32,
-      "previous_price": null,
+      "price": 195,
+      "previous_price": 199,
       "currency": "MXN",
-      "discount": null,
+      "discount": 2,
       "rating": 4.9,
       "reviews": 43596,
       "sold": "+10 mil vendidos",
@@ -677,7 +675,7 @@
         "Es muy cómodo y ergonómico; no cansa la muñeca.",
         "La pila que trae dura muchísimo tiempo."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
@@ -686,7 +684,7 @@
       "permalink": "https://www.mercadolibre.com.mx/smartwatch-huawei-band-11-caja-de-polimeros-durables-gran-pantalla-de-162-monitoreo-de-sueno-bienestar-emocional-negro/p/MLM64371507",
       "title": "Huawei Band 11",
       "category": "Wearables",
-      "price": 799,
+      "price": 791,
       "previous_price": 999,
       "currency": "MXN",
       "discount": 20,
@@ -704,7 +702,7 @@
         "Pantalla nítida, colores correctos y brillantes.",
         "No puedes contestar llamadas; no tiene bocina ni altavoz."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
@@ -733,7 +731,7 @@
       ],
       "last_price_check": "2026-12-11T13:38:55.149Z",
       "last_review_check": "2026-09-11T00:00:00-05:00",
-      "last_price_error": "2026-12-16T05:05:43.885Z",
+      "last_price_error": "2026-12-16T20:21:33.280Z",
       "last_price_error_message": "No se encontró la ficha destacada del producto"
     },
     {
@@ -760,19 +758,19 @@
         "Tiene un arranque con Windows 10 excelente.",
         "Es un cambio tremendo a comparación del HDD."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
-      "id": "MLM3171325002",
+      "id": "MLM3087835290",
       "catalog_product_id": "MLM8753142",
-      "permalink": "https://www.mercadolibre.com.mx/nintendo-switch-super-mario-odyssey/p/MLM8753142",
+      "permalink": "https://www.mercadolibre.com.mx/super-mario-odyssey-juego-fisico-para-nintendo-switch-y-switch-2/p/MLM8753142",
       "title": "Super Mario Odyssey para Nintendo Switch",
       "category": "Gaming",
-      "price": 899,
-      "previous_price": 1099,
+      "price": 959.32,
+      "previous_price": 1329,
       "currency": "MXN",
-      "discount": 18,
+      "discount": 27,
       "rating": 4.9,
       "reviews": 9860,
       "sold": "+50 mil vendidos",
@@ -787,7 +785,7 @@
         "Un juego lleno de detalles, muy bien hecho; vale mucho la pena.",
         "El juego vino en perfecto estado."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
@@ -816,7 +814,7 @@
       ],
       "last_price_check": "2026-12-11T13:38:55.149Z",
       "last_review_check": "2026-09-11T00:00:00-05:00",
-      "last_price_error": "2026-12-16T05:05:43.885Z",
+      "last_price_error": "2026-12-16T20:21:33.280Z",
       "last_price_error_message": "No se encontró la ficha destacada del producto"
     },
     {
@@ -845,7 +843,7 @@
       ],
       "last_price_check": "2026-12-06T19:24:13.669Z",
       "last_review_check": "2026-09-11T00:00:00-05:00",
-      "last_price_error": "2026-12-16T05:05:43.885Z",
+      "last_price_error": "2026-12-16T20:21:33.280Z",
       "last_price_error_message": "No se encontró la ficha destacada del producto"
     },
     {
@@ -874,7 +872,7 @@
       ],
       "last_price_check": "2026-11-23T22:45:38.506Z",
       "last_review_check": "2026-09-11T00:00:00-05:00",
-      "last_price_error": "2026-12-16T05:05:43.885Z",
+      "last_price_error": "2026-12-16T20:21:33.280Z",
       "last_price_error_message": "No se encontró la ficha destacada del producto"
     },
     {
@@ -901,7 +899,7 @@
         "El sonido es excelente, potente y se conecta con rapidez.",
         "Funciona muy bien al aire libre y la batería tiene buena duración."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
@@ -928,16 +926,16 @@
         "Las teclas se sienten suaves y la calidad de construcción es buena.",
         "El formato compacto conserva el teclado numérico y resulta cómodo."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
-      "id": "MLM2531649521",
+      "id": "MLM2073205901",
       "catalog_product_id": "MLM19864195",
       "permalink": "https://www.mercadolibre.com.mx/router-archer-wifi-6-hasta-1800mbps-tp-link/p/MLM19864195",
       "title": "Router TP-Link Archer AX23 Wi-Fi 6",
       "category": "Conectividad",
-      "price": 1194,
+      "price": 1549,
       "previous_price": null,
       "currency": "MXN",
       "discount": null,
@@ -955,7 +953,7 @@
         "La red de 5 GHz mantiene buena velocidad y estabilidad.",
         "Es fácil de configurar y permite separar las dos bandas."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
@@ -964,7 +962,7 @@
       "permalink": "https://www.mercadolibre.com.mx/pack-x3-sistema-wi-fi-6-mesh-halo-h60x-para-todo-el-hogar-mercusys/p/MLM47803684",
       "title": "Sistema Wi-Fi 6 Mesh Mercusys Halo H60X, paquete de 3",
       "category": "Conectividad",
-      "price": 2383,
+      "price": 2393,
       "previous_price": null,
       "currency": "MXN",
       "discount": null,
@@ -982,7 +980,7 @@
         "La configuración es sencilla y la aplicación resulta práctica.",
         "Mejoró la cobertura, aunque la distancia entre nodos sí importa."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
@@ -1011,7 +1009,7 @@
       ],
       "last_price_check": "2026-10-17T14:02:15.986722+00:00",
       "last_review_check": "2026-09-11T00:00:00-05:00",
-      "last_price_error": "2026-12-16T05:05:43.885Z",
+      "last_price_error": "2026-12-16T20:21:33.280Z",
       "last_price_error_message": "No se encontró la ficha destacada del producto"
     },
     {
@@ -1038,7 +1036,7 @@
         "La imagen es clara de día y de noche, con buena conexión Wi-Fi.",
         "La detección de movimiento y el audio ayudan a vigilar exteriores."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
@@ -1065,7 +1063,7 @@
         "La imagen se ve clara y la instalación resulta sencilla para videollamadas y clases.",
         "El micrófono cumple, aunque para grabaciones exigentes conviene usar uno dedicado."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
@@ -1092,7 +1090,7 @@
         "El sonido tiene buenos graves y los audífonos son cómodos durante varias horas.",
         "La batería dura bien y el emparejamiento con el teléfono es rápido."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
@@ -1119,7 +1117,7 @@
         "Permite conectar pantalla y varios accesorios al mismo tiempo sin complicaciones.",
         "La construcción se siente sólida y cumple con los puertos anunciados."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
@@ -1148,7 +1146,7 @@
       ],
       "last_price_check": "2026-12-03T13:36:00.124Z",
       "last_review_check": "2026-09-11T00:00:00-05:00",
-      "last_price_error": "2026-12-16T05:05:43.885Z",
+      "last_price_error": "2026-12-16T20:21:33.280Z",
       "last_price_error_message": "No se encontró la ficha destacada del producto"
     },
     {
@@ -1157,7 +1155,7 @@
       "permalink": "https://www.mercadolibre.com.mx/adaptador-inalambrico-usb-tp-link-archer-t3u-plus-dual-band-ac1300/p/MLM47344125",
       "title": "Adaptador Wi-Fi USB TP-Link Archer T3U Plus",
       "category": "Conectividad",
-      "price": 588.54,
+      "price": 590.94,
       "previous_price": null,
       "currency": "MXN",
       "discount": null,
@@ -1175,7 +1173,7 @@
         "Mejoró la señal incluso a varios metros del módem y atravesando paredes.",
         "Windows lo reconoció rápidamente y la conexión se mantuvo estable."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
@@ -1204,7 +1202,7 @@
       ],
       "last_price_check": "2026-09-15T16:52:33.674174+00:00",
       "last_review_check": "2026-09-11T00:00:00-05:00",
-      "last_price_error": "2026-12-16T05:05:43.885Z",
+      "last_price_error": "2026-12-16T20:21:33.280Z",
       "last_price_error_message": "No se encontró la ficha destacada del producto"
     },
     {
@@ -1233,7 +1231,7 @@
       ],
       "last_price_check": "2026-12-11T04:31:05.927Z",
       "last_review_check": "2026-09-11T00:00:00-05:00",
-      "last_price_error": "2026-12-16T05:05:43.885Z",
+      "last_price_error": "2026-12-16T20:21:33.280Z",
       "last_price_error_message": "No se encontró la ficha destacada del producto"
     },
     {
@@ -1260,7 +1258,7 @@
         "La imagen es clara de día y de noche, y la aplicación organiza bien las grabaciones.",
         "La detección es sensible y puede generar demasiadas notificaciones si no se ajusta."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
@@ -1287,7 +1285,7 @@
         "Los colores se ven vivos y el tamaño facilita trabajar con varias ventanas.",
         "Cumple con los 100 Hz; conviene ajustar el brillo inicial al gusto."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
@@ -1314,7 +1312,7 @@
         "Se conecta con facilidad a varios dispositivos y sus teclas resultan silenciosas.",
         "El formato compacto facilita transportarlo; conviene revisar la distribución elegida."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
@@ -1323,8 +1321,8 @@
       "permalink": "https://www.mercadolibre.com.mx/maono-microfono-pc-para-gamer-microfono-usb-rgb-con-cancelacion-de-ruido-silencio-ganancia-y-monitoreo-para-streaming-podcast-youtube-celular-y-ps5-ps4-dgm20-negro/p/MLM38673303",
       "title": "Micrófono USB Maono DGM20 RGB",
       "category": "Audio",
-      "price": 788.64,
-      "previous_price": 1194,
+      "price": 793.4,
+      "previous_price": 1201,
       "currency": "MXN",
       "discount": 33,
       "rating": 4.8,
@@ -1341,7 +1339,7 @@
         "El audio se percibe claro y la cancelación de ruido ayuda a aislar la voz.",
         "Es fácil de configurar; la ganancia y el monitoreo permiten ajustar la grabación."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
@@ -1368,16 +1366,16 @@
         "La carcasa metálica se siente sólida y mantiene estable la conexión gigabit.",
         "La instalación es directa: basta conectar los cables para comenzar a usarlo."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
-      "id": "MLM3858765759",
+      "id": "MLM6662967794",
       "catalog_product_id": "MLM27960105",
       "permalink": "https://www.mercadolibre.com.mx/adaptador-de-corriente-cargador-de-pared-samsung-25w-sin-cable-nueva-generacion-2023-carga-super-rapida-modelo-ep-t2510n-tecnologia-gan-eficiencia-energetica-negro/p/MLM27960105",
       "title": "Cargador Samsung GaN de 25 W USB-C",
       "category": "Accesorios",
-      "price": 181,
+      "price": 180,
       "previous_price": null,
       "currency": "MXN",
       "discount": null,
@@ -1395,7 +1393,7 @@
         "La carga rápida funciona bien con equipos Samsung compatibles y sin calentamiento excesivo.",
         "No incluye cable USB-C; hay que considerar ese accesorio por separado."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
@@ -1404,10 +1402,10 @@
       "permalink": "https://www.mercadolibre.com.mx/audifonos-hyperx-cloud-stinger-2-core-alambricos-gaming-negro/p/MLM22448503",
       "title": "Audífonos HyperX Cloud Stinger 2 Core",
       "category": "Gaming",
-      "price": 864.5,
-      "previous_price": 898,
+      "price": 949.97,
+      "previous_price": null,
       "currency": "MXN",
-      "discount": 3,
+      "discount": null,
       "rating": 4.8,
       "reviews": 2668,
       "sold": "+1,000 vendidos",
@@ -1422,7 +1420,7 @@
         "Son ligeros y cómodos para sesiones de juego, con buen aislamiento.",
         "El audio cumple por el precio; algunos compradores prefieren graves más fuertes."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
@@ -1449,7 +1447,7 @@
         "La imagen es clara para videollamadas y la instalación resulta sencilla.",
         "La tapa de privacidad es práctica; el video está limitado a 30 cuadros por segundo."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
@@ -1469,17 +1467,15 @@
       "official_store": true,
       "price_signal": "Oferta destacada",
       "reason": "Bocina compacta de 5 W con protección IP67, hasta 20 horas de batería y sonido configurable desde la aplicación.",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_2X_894365-MLA100057047551_122025-F.webp",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_2X_615089-MLA123940016091_122026-F.webp",
       "affiliate_url": "https://meli.la/1FmDSVB",
       "available": true,
       "review_snippets": [
         "El sonido conserva buena claridad incluso a volumen alto y la batería dura bastante.",
         "Es ligera y resistente al agua; sus 5 W están pensados para espacios pequeños."
       ],
-      "last_price_check": "2026-12-15T08:46:50.586Z",
-      "last_review_check": "2026-09-11T00:00:00-05:00",
-      "last_price_error": "2026-12-16T05:05:43.885Z",
-      "last_price_error_message": "No se encontró la ficha destacada del producto"
+      "last_price_check": "2026-12-16T20:21:33.280Z",
+      "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
       "id": "MLM1974761071",
@@ -1505,19 +1501,19 @@
         "Se siente compacto y sólido, y permite cargar teléfonos y computadoras compatibles.",
         "Al utilizar varios puertos se divide la potencia y algunos compradores reportan calentamiento."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
-      "id": "MLM4411326662",
+      "id": "MLM2230781917",
       "catalog_product_id": "MLM23995388",
       "permalink": "https://www.mercadolibre.com.mx/amazon-echo-pop-c2h4r9-con-asistente-virtual-alexa-control-de-voz-charcoal/p/MLM23995388",
       "title": "Amazon Echo Pop con Alexa",
       "category": "Hogar inteligente",
-      "price": 917,
-      "previous_price": null,
+      "price": 899,
+      "previous_price": 1199,
       "currency": "MXN",
-      "discount": null,
+      "discount": 25,
       "rating": 4.9,
       "reviews": 108879,
       "sold": "+100 mil vendidos",
@@ -1532,19 +1528,19 @@
         "La configuración es sencilla y los micrófonos responden bien en una habitación.",
         "Necesita permanecer conectado a corriente y su sonido es menos potente que un Echo Dot."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
-      "id": "MLM4365084256",
+      "id": "MLM6190437854",
       "catalog_product_id": "MLM43438189",
       "permalink": "https://www.mercadolibre.com.mx/xiaomi-smart-band-9-active-pantalla-tft-de-147bateria-18-diasresistencia-al-agua-de-5-atmmonitor-de-saludcolor-negro/p/MLM43438189",
       "title": "Xiaomi Smart Band 9 Active",
       "category": "Wearables",
-      "price": 655.71,
-      "previous_price": 927.33,
+      "price": 590,
+      "previous_price": 999,
       "currency": "MXN",
-      "discount": 29,
+      "discount": 40,
       "rating": 4.8,
       "reviews": 20417,
       "sold": "+10 mil vendidos",
@@ -1559,19 +1555,19 @@
         "La correa resulta cómoda y la batería tiene buena duración para el uso diario.",
         "No incluye GPS y la autonomía real depende de las funciones activadas."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-11T00:00:00-05:00"
     },
     {
-      "id": "MLM2597507159",
+      "id": "MLM3146858782",
       "catalog_product_id": "MLM28098308",
       "permalink": "https://www.mercadolibre.com.mx/cable-usb-c-a-usb-c-ugreen-de-240w-para-carga-rapida-y-datos-de-2-m/p/MLM28098308",
       "title": "Cable Ugreen USB-C de 240 W y 2 metros",
       "category": "Accesorios",
       "price": 274.99,
-      "previous_price": 427.14,
+      "previous_price": 299,
       "currency": "MXN",
-      "discount": 35,
+      "discount": 8,
       "rating": 4.9,
       "reviews": 428,
       "sold": "+1,000 vendidos",
@@ -1586,7 +1582,7 @@
         "La conexión se siente firme y los dos metros de longitud resultan cómodos para el uso diario.",
         "Carga dispositivos compatibles con rapidez; la transferencia de datos está limitada a velocidad USB 2.0."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-15T00:00:00-05:00"
     },
     {
@@ -1595,8 +1591,8 @@
       "permalink": "https://www.mercadolibre.com.mx/luz-de-panel-led-neewer-660-pro-rgb-con-control-por-app-y-u-soporte/p/MLM39607236",
       "title": "Panel LED Neewer 660 Pro RGB",
       "category": "Creación de contenido",
-      "price": 2465,
-      "previous_price": 3389,
+      "price": 2480,
+      "previous_price": 3410,
       "currency": "MXN",
       "discount": 27,
       "rating": 4.9,
@@ -1613,7 +1609,7 @@
         "La luz tiene buena potencia, materiales sólidos y muchas opciones de color desde la aplicación.",
         "La publicación incluye un panel y maleta; el trípode y las baterías recargables se compran por separado."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-15T00:00:00-05:00"
     },
     {
@@ -1640,7 +1636,7 @@
         "El sonido y los graves cumplen bien por el precio, y el diseño ligero resulta cómodo.",
         "No tienen cancelación activa de ruido y las letras laterales se iluminan durante el uso."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-15T00:00:00-05:00"
     },
     {
@@ -1667,7 +1663,7 @@
         "La conexión Bluetooth es rápida, estable y ahorra un puerto USB en la computadora.",
         "Su tamaño compacto facilita transportarlo, aunque puede sentirse pequeño en manos grandes."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-15T00:00:00-05:00"
     },
     {
@@ -1694,7 +1690,7 @@
         "La forma vertical mejora la comodidad de la muñeca durante jornadas largas de trabajo.",
         "Está diseñado para diestros y requiere un periodo de adaptación frente a un mouse convencional."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-15T00:00:00-05:00"
     },
     {
@@ -1721,7 +1717,7 @@
         "Se siente firme, compacto y cómodo tanto para jugar como para escribir.",
         "Las teclas mecánicas pueden resultar ruidosas si se usa de noche o en un espacio compartido."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-19T00:00:00-05:00"
     },
     {
@@ -1748,7 +1744,7 @@
         "Compradores destacan su velocidad y estabilidad al grabar fotografía y video en alta resolución.",
         "Conviene verificar la compatibilidad SDXC y la capacidad máxima admitida por el dispositivo."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-19T00:00:00-05:00"
     },
     {
@@ -1775,7 +1771,7 @@
         "El mapeo por habitaciones y el control desde la aplicación ahorran tiempo en la limpieza cotidiana.",
         "No sustituye una limpieza profunda porque puede dejar rincones o zonas bajo ciertos muebles."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-19T00:00:00-05:00"
     },
     {
@@ -1802,16 +1798,16 @@
         "La imagen y el brillo tienen buena relación calidad-precio en espacios oscuros o con luz moderada.",
         "El sistema integrado es práctico, aunque puede sentirse menos fluido que un reproductor externo."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-19T00:00:00-05:00"
     },
     {
-      "id": "MLM2421211053",
+      "id": "MLM3786166251",
       "catalog_product_id": "MLM53610640",
       "permalink": "https://www.mercadolibre.com.mx/bocina-sony-portatil-inalambrico-ult-field-3-srs-ult30-color-negro/p/MLM53610640",
       "title": "Bocina Sony ULT Field 3",
       "category": "Audio",
-      "price": 2699,
+      "price": 2608,
       "previous_price": null,
       "currency": "MXN",
       "discount": null,
@@ -1829,7 +1825,7 @@
         "El sonido es potente y envolvente, con graves notorios sin distorsión a volumen alto.",
         "Su construcción es sólida y la batería dura bien, aunque no es la bocina más compacta de la categoría."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-09-19T00:00:00-05:00"
     },
     {
@@ -1856,7 +1852,7 @@
         "El sonido detallado y balanceado funciona bien para monitoreo, edición y grabación.",
         "El cable largo es útil en estudio, pero el formato alámbrico puede resultar estorboso fuera de casa."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-10-11T08:30:00-05:00"
     },
     {
@@ -1883,7 +1879,7 @@
         "Compradores destacan la estabilidad, el alcance y la facilidad de configuración para aprovechar conexiones rápidas.",
         "El modo repetidor puede requerir configuración adicional y la banda de 5 GHz pierde alcance al atravesar paredes."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-10-11T08:30:00-05:00"
     },
     {
@@ -1912,7 +1908,7 @@
       ],
       "last_price_check": "2026-10-30T17:03:11.429Z",
       "last_review_check": "2026-10-11T08:30:00-05:00",
-      "last_price_error": "2026-12-16T05:05:43.885Z",
+      "last_price_error": "2026-12-16T20:21:33.280Z",
       "last_price_error_message": "No se encontró la ficha destacada del producto"
     },
     {
@@ -1921,8 +1917,8 @@
       "permalink": "https://www.mercadolibre.com.mx/yutucam-camara-de-seguridad-exterior-2pcs-wifi-full-hd-24ghz-3mp-ip66-ptz-360-alarma-resolucion-camara-vigilancia-vision-nocturna-incluida-audio-bidireccional-color-blanco-seguimiento-de-movimiento/p/MLM59146646",
       "title": "Paquete de 2 cámaras exteriores YUTUCAM de 3 MP",
       "category": "Hogar inteligente",
-      "price": 425.22,
-      "previous_price": 695.45,
+      "price": 425.65,
+      "previous_price": 696.15,
       "currency": "MXN",
       "discount": 38,
       "rating": 4.8,
@@ -1939,7 +1935,7 @@
         "La instalación resulta sencilla y la imagen diurna y nocturna permite reconocer personas y objetos.",
         "Solo admite Wi-Fi de 2.4 GHz, necesita alimentación eléctrica y conviene revisar los permisos de la aplicación."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-10-11T08:30:00-05:00"
     },
     {
@@ -1959,14 +1955,14 @@
       "official_store": true,
       "price_signal": "Oferta destacada",
       "reason": "Audífonos over-ear con cancelación activa, audio LDAC y hasta 40 horas de batería con ANC a un precio competitivo.",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_2X_765781-MLA96280511512_102025-F.webp",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_2X_831661-MLA123942574793_122026-F.webp",
       "affiliate_url": "https://meli.la/1khYKtN",
       "available": true,
       "review_snippets": [
         "El sonido, la comodidad y la duración de la batería ofrecen una relación calidad-precio sobresaliente.",
         "La cancelación funciona mejor con ruidos constantes; sonidos repentinos siguen siendo perceptibles y no tiene baja latencia para jugar."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-10-17T09:02:15-05:00"
     },
     {
@@ -1993,7 +1989,7 @@
         "Las aplicaciones funcionan de forma rápida y la reproducción 4K ofrece una imagen nítida por su precio.",
         "Solo dispone de 8 GB y conviene configurar el apagado para que el dispositivo no permanezca encendido con la televisión apagada."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-10-17T09:02:15-05:00"
     },
     {
@@ -2020,7 +2016,7 @@
         "La tinta rinde mucho, la impresión es clara y la conexión por Wi-Fi resulta práctica para el uso diario.",
         "La impresión a doble cara es manual y algunos compradores señalan que la configuración inicial puede requerir atención."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-10-17T09:02:15-05:00"
     },
     {
@@ -2047,7 +2043,7 @@
         "La pantalla es ligera, fácil de conectar y útil como segundo monitor para trabajo o viajes.",
         "Los altavoces tienen volumen limitado y algunos equipos requieren alimentación adicional cuando se usa HDMI."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-10-17T09:02:15-05:00"
     },
     {
@@ -2074,7 +2070,7 @@
         "Compradores destacan la instalación sencilla, la interfaz fluida y la comodidad del control por voz.",
         "La resolución máxima es Full HD, no 4K, y el alcance del control puede variar según la ubicación del equipo."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-10-30T00:00:00-05:00"
     },
     {
@@ -2094,14 +2090,14 @@
       "official_store": true,
       "price_signal": "Oferta destacada",
       "reason": "Bocina potente con BassUp 2.0, protección IPX7, batería prolongada y función de power bank para reuniones y exteriores.",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_2X_952966-MLA111981357383_052026-F.webp",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_2X_842353-MLA123948652109_122026-F.webp",
       "affiliate_url": "https://meli.la/2vCWcJL",
       "available": true,
       "review_snippets": [
         "El sonido potente, los bajos presentes y la conexión sencilla reciben buenos comentarios para uso dentro y fuera de casa.",
         "La autonomía anunciada depende del volumen y de funciones como BassUp y las luces, por lo que puede reducirse con uso intensivo."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-10-30T00:00:00-05:00"
     },
     {
@@ -2128,7 +2124,7 @@
         "El diseño delgado, los materiales y la carga por USB-C ofrecen una solución práctica para llevar energía adicional.",
         "La carga inalámbrica es más lenta que por cable y la fijación magnética en Android puede requerir una funda o aro compatible."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-10-30T00:00:00-05:00"
     },
     {
@@ -2155,7 +2151,7 @@
         "El formato compacto, los colores y la construcción reciben buenos comentarios por su relación calidad-precio.",
         "El diseño de 60% elimina teclas dedicadas y algunos compradores consideran mejorables los switches incluidos para jugar en PC."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-10-30T00:00:00-05:00"
     },
     {
@@ -2182,7 +2178,7 @@
         "El audio claro, el tamaño compacto y los protectores contra viento destacan para grabaciones y contenido móvil.",
         "Conviene confirmar el conector del receptor antes de comprar; algunos usuarios reportan que el adaptador esperado para iPhone no venía incluido."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-10-30T00:00:00-05:00"
     },
     {
@@ -2209,7 +2205,7 @@
         "Las llamadas desde la muñeca, la función para localizar el teléfono y la relación calidad-precio reciben buenos comentarios.",
         "La duración real de la batería depende del uso y sus mediciones de bienestar son orientativas, no sustituyen equipo médico."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-10-30T00:00:00-05:00"
     },
     {
@@ -2236,7 +2232,7 @@
         "Compradores destacan la mejora de cobertura, la estabilidad y la configuración sencilla desde la aplicación Deco.",
         "La cobertura final depende de paredes y ubicación; conviene distribuir los nodos y usar backhaul cableado cuando sea posible."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-10-30T00:00:00-05:00"
     },
     {
@@ -2263,7 +2259,7 @@
         "La precisión, los clics silenciosos y la comodidad para jornadas largas son los aspectos más valorados.",
         "Es la versión grande para diestros; algunos compradores consideran más ruidoso el clic de la rueda y algo flojos los botones laterales."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-10-30T00:00:00-05:00"
     },
     {
@@ -2290,7 +2286,7 @@
         "Su funcionamiento silencioso y el respaldo para módems o equipos esenciales reciben buenas referencias en cortes breves.",
         "La autonomía depende de la carga conectada; un comprador obtuvo cerca de veinte minutos con Starlink y el límite es de 330 W."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-10-30T00:00:00-05:00"
     },
     {
@@ -2317,7 +2313,7 @@
         "La portabilidad, la pantalla Full HD y la posibilidad de usar juegos y aplicaciones de Windows son sus principales atractivos.",
         "La autonomía depende del juego, el brillo y el modo de rendimiento; para sesiones largas conviene tener el cargador cerca."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-10-30T00:00:00-05:00"
     },
     {
@@ -2346,19 +2342,19 @@
       ],
       "last_price_check": "2026-12-15T08:46:50.586Z",
       "last_review_check": "2026-11-13T00:00:00-05:00",
-      "last_price_error": "2026-12-16T05:05:43.885Z",
+      "last_price_error": "2026-12-16T20:21:33.280Z",
       "last_price_error_message": "No se encontró la ficha destacada del producto"
     },
     {
-      "id": "MLM4376199314",
+      "id": "MLM3400052834",
       "catalog_product_id": "MLM40057670",
       "permalink": "https://www.mercadolibre.com.mx/bocina-sony-portatil-inalambrica-ult-field-1-srs-ult10-color-negro-bluetooth/p/MLM40057670",
       "title": "Bocina Sony ULT Field 1",
       "category": "Audio",
-      "price": 1767,
-      "previous_price": 2398,
+      "price": 1799,
+      "previous_price": 3329,
       "currency": "MXN",
-      "discount": 26,
+      "discount": 45,
       "rating": 4.9,
       "reviews": 2286,
       "sold": "+1,000 vendidos",
@@ -2373,7 +2369,7 @@
         "Compradores destacan el sonido potente, los graves y el tamaño fácil de transportar para uso cotidiano.",
         "El refuerzo ULT aumenta los bajos, pero el volumen y ese modo pueden reducir la duración real de la batería."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-11-13T00:00:00-05:00"
     },
     {
@@ -2400,7 +2396,7 @@
         "La conexión sencilla, la precisión de los joysticks Hall y la respuesta sin retrasos reciben muy buenas referencias.",
         "Su cuerpo es algo menor que un control de Xbox y las gomas de los sticks pueden requerir limpieza o protectores."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-11-13T00:00:00-05:00"
     },
     {
@@ -2427,7 +2423,7 @@
         "La carga rápida, los cables integrados y el buen desempeño durante viajes son los aspectos más elogiados.",
         "Por su capacidad tiene más peso que una batería pequeña y la potencia final depende del puerto y dispositivo conectados."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-11-13T00:00:00-05:00"
     },
     {
@@ -2454,7 +2450,7 @@
         "La pantalla nítida, el GPS y una autonomía de varios días destacan por su relación entre funciones y precio.",
         "Algunos compradores mencionan detección lenta de actividades o menor sensibilidad táctil; las mediciones son orientativas."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-11-13T00:00:00-05:00"
     },
     {
@@ -2481,7 +2477,7 @@
         "La configuración práctica, el sonido claro y la respuesta rápida de Alexa reciben comentarios favorables.",
         "Necesita permanecer conectado a la corriente y sus funciones dependen de Wi-Fi, cuenta Amazon y servicios compatibles."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-11-13T00:00:00-05:00"
     },
     {
@@ -2508,7 +2504,7 @@
         "La cobertura de 360 grados, la imagen Full HD y el audio bidireccional son útiles para supervisar interiores.",
         "La configuración requiere la aplicación EZVIZ y este modelo no es resistente al agua ni está pensado para exterior."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-11-13T00:00:00-05:00"
     },
     {
@@ -2535,7 +2531,7 @@
         "Un comprador reportó mejor cobertura en las habitaciones alejadas del router.",
         "Varios compradores mencionaron que pudieron configurarlo rápido desde la aplicación."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-12-02T00:00:00-05:00"
     },
     {
@@ -2562,7 +2558,7 @@
         "Un comprador valoró el tamaño compacto para llevarlo en su mochila de trabajo.",
         "Otro destacó la velocidad de carga y la utilidad del cable USB-C integrado."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-12-02T00:00:00-05:00"
     },
     {
@@ -2589,7 +2585,7 @@
         "Un comprador destacó que el disco es pequeño y fácil de transportar.",
         "Otro indicó que la consola reconoció el disco después de formatearlo desde la propia consola."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-12-02T00:00:00-05:00"
     },
     {
@@ -2616,7 +2612,7 @@
         "Un comprador reportó una carga rápida en su iPhone 14 Plus.",
         "Otro recomendó el cargador para usar la carga rápida en un Galaxy S25 Ultra."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-12-02T00:00:00-05:00"
     },
     {
@@ -2625,8 +2621,8 @@
       "permalink": "https://www.mercadolibre.com.mx/maono-microfono-usbxlrinalambrico-con-cancelacion-de-ruido-para-podcasting-grabacion-de-voz-streaming-creacion-de-contenido-gaming-pd200w-hybrid/p/MLM64300917",
       "title": "Micrófono Maono PD200W Hybrid",
       "category": "Creación de contenido",
-      "price": 1986,
-      "previous_price": 3599,
+      "price": 1998,
+      "previous_price": 3620,
       "currency": "MXN",
       "discount": 44,
       "rating": 4.9,
@@ -2643,12 +2639,12 @@
         "Un comprador obtuvo voz más clara en videollamadas al usar la reducción de ruido del micrófono.",
         "Otro destacó la firmeza de la base y la calidad de los materiales."
       ],
-      "last_price_check": "2026-12-16T05:05:43.885Z",
+      "last_price_check": "2026-12-16T20:21:33.280Z",
       "last_review_check": "2026-12-02T00:00:00-05:00"
     }
   ],
   "sync": {
-    "price_success": 85,
+    "price_success": 87,
     "price_total": 97,
     "buyer_comments": "editorial_snapshot"
   }
